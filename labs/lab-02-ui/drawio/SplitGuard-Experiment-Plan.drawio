@@ -1,0 +1,348 @@
+<mxfile host="drawio-plugin" modified="2026-11-24T11:00:23.352Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="22.1.22" etag="hIDg03Cf8Zt0-FoZKtr0" type="embed" pages="2">
+  <diagram id="plan-new" name="Создание — 50/50">
+    <mxGraphModel dx="926" dy="559" grid="1" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="984" background="#F3F6FB" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header" style="fillColor=#FFFFFF;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry width="1200" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="brand" value="SplitGuard" style="text;html=1;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="48" y="24" width="240" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="role" value="PM · Менеджер продукта" style="rounded=1;arcSize=35;html=1;fillColor=#EEF3FF;strokeColor=none;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="928" y="20" width="224" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="Создание плана эксперимента" style="text;html=1;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=32;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="48" y="112" width="880" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="description" value="Сформулируйте гипотезу, задайте параметры и отправьте план аналитику." style="text;html=1;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="48" y="160" width="824" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="hypothesis-panel" style="rounded=1;arcSize=4;fillColor=#FFFFFF;strokeColor=#D9E2EF;" parent="1" vertex="1">
+          <mxGeometry x="48" y="200" width="688" height="336" as="geometry" />
+        </mxCell>
+        <mxCell id="hypothesis-heading" value="Гипотеза и варианты" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="220" width="640" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="name-label" value="Название эксперимента" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="260" width="312" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="name" value="Порядок полей адреса" style="rounded=1;arcSize=16;html=1;align=left;spacingLeft=10;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="284" width="312" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="key-label" value="Ключ эксперимента" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="400" y="260" width="312" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="key" value="address_fields_order" style="rounded=1;arcSize=16;html=1;align=left;spacingLeft=10;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="400" y="284" width="312" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="hypothesis-label" value="Гипотеза" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="336" width="640" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="hypothesis" value="Если перенести поле «Индекс» перед полем «Улица», конверсия в заказ вырастет с 10% как минимум до 12,84%." style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="360" width="640" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="variant-a-label" value="Вариант A · контроль" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="428" width="312" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="variant-a" value="Текущая форма: индекс после улицы." style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=left;spacingLeft=10;spacingRight=10;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="452" width="312" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="variant-b-label" value="Вариант B · тест" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="400" y="428" width="312" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="variant-b" value="Новая форма: индекс перед улицей." style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=left;spacingLeft=10;spacingRight=10;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="400" y="452" width="312" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="params-panel" style="rounded=1;arcSize=4;fillColor=#FFFFFF;strokeColor=#D9E2EF;" parent="1" vertex="1">
+          <mxGeometry x="48" y="552" width="688" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="params-heading" value="Параметры эксперимента" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="572" width="640" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="window-label" value="Срок на покупку" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="616" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="window" value="24 ч" style="rounded=1;arcSize=16;html=1;align=left;spacingLeft=10;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="640" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="share-b-label" value="Доля B · задаётся" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="292" y="616" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="share-b" value="50%" style="rounded=1;arcSize=16;html=1;align=left;spacingLeft=10;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="292" y="640" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="share-a-label" value="Доля A · автоматически" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="512" y="616" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="share-a" value="50%" style="rounded=1;arcSize=16;html=1;align=left;spacingLeft=10;fillColor=#EDF1F7;strokeColor=#D9E2EF;fontFamily=Arial;fontSize=15;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="512" y="640" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="window-hint" value="Срок одинаков для A и B и отсчитывается от первого назначения участника." style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="72" y="690" width="640" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="share-hint" value="Доля B должна быть больше 0% и меньше 100%. Доля A = 100% − доля B." style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="72" y="714" width="640" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="baseline-label" value="Базовая конверсия" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="752" width="148" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="baseline" value="10%" style="rounded=1;arcSize=16;html=1;align=left;spacingLeft=10;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="776" width="148" height="40" as="geometry" />
+        </mxCell>
+        <object label="Прирост (MDE)" tooltip="Минимально интересующий прирост конверсии в процентных пунктах." id="mde-label">
+          <mxCell style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+            <mxGeometry x="236" y="752" width="148" height="20" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="mde" value="+2,84 п.п." style="rounded=1;arcSize=16;html=1;align=left;spacingLeft=10;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="236" y="776" width="148" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="alpha-label" value="Значимость (α)" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="400" y="752" width="148" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="alpha" value="5%" style="rounded=1;arcSize=16;html=1;align=left;spacingLeft=10;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="400" y="776" width="148" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="power-label" value="Мощность" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="564" y="752" width="148" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="power" value="80%" style="rounded=1;arcSize=16;html=1;align=left;spacingLeft=10;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="564" y="776" width="148" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="mde-hint" value="MDE — минимально интересующий прирост в процентных пунктах." style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="72" y="832" width="640" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="calculator-panel" style="rounded=1;arcSize=4;fillColor=#FFFFFF;strokeColor=#D9E2EF;" parent="1" vertex="1">
+          <mxGeometry x="760" y="200" width="392" height="336" as="geometry" />
+        </mxCell>
+        <mxCell id="calculator-title" value="Калькулятор выборки" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="784" y="220" width="344" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="metric" value="Метрика: конверсия в заказ" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="784" y="256" width="344" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="sample-a-block" style="rounded=1;arcSize=10;fillColor=#EEF3FF;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="784" y="296" width="344" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="sample-a-label" value="A · контроль, 50%" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="800" y="310" width="176" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sample-a" value="2 000" style="text;html=1;align=right;spacing=0;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="992" y="306" width="120" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="sample-b-block" style="rounded=1;arcSize=10;fillColor=#EEF3FF;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="784" y="352" width="344" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="sample-b-label" value="B · тест, 50%" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="800" y="366" width="176" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sample-b" value="2 000" style="text;html=1;align=right;spacing=0;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="992" y="362" width="120" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="sample-total-label" value="Всего участников" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="784" y="420" width="192" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sample-total" value="4 000" style="text;html=1;align=right;spacing=0;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="992" y="416" width="120" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="recalc-hint" value="Выборка пересчитывается при изменении параметров." style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="784" y="464" width="344" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="sample-note" value="Числа в макете округлены вверх до сотен." style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="784" y="488" width="344" height="18" as="geometry" />
+        </mxCell>
+        <object label="Сохранить черновик" tooltip="Сохраняет план в статусе DRAFT без отправки аналитику." id="save">
+          <mxCell style="rounded=1;arcSize=16;html=1;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+            <mxGeometry x="704" y="904" width="200" height="44" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Отправить на согласование" tooltip="Переводит план из DRAFT в IN_REVIEW и отправляет аналитику. Эксперимент ещё не запущен." id="submit">
+          <mxCell style="rounded=1;arcSize=16;html=1;fillColor=#254DB1;strokeColor=none;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#FFFFFF;" parent="1" vertex="1">
+            <mxGeometry x="920" y="904" width="232" height="44" as="geometry" />
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="plan-edit" name="Редактирование — 80/20">
+    <mxGraphModel dx="926" dy="559" grid="1" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="984" background="#F3F6FB" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header" style="fillColor=#FFFFFF;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry width="1200" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="brand" value="SplitGuard" style="text;html=1;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="48" y="24" width="240" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="role" value="PM · Менеджер продукта" style="rounded=1;arcSize=35;html=1;fillColor=#EEF3FF;strokeColor=none;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="928" y="20" width="224" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="Редактирование плана эксперимента" style="text;html=1;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=32;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="48" y="112" width="880" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="description" value="Измените план и отправьте его на повторное согласование." style="text;html=1;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="48" y="160" width="824" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="draft-status" value="Черновик · DRAFT" style="rounded=1;arcSize=40;html=1;fillColor=#EDF1F7;strokeColor=#D9E2EF;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="984" y="120" width="168" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="hypothesis-panel" style="rounded=1;arcSize=4;fillColor=#FFFFFF;strokeColor=#D9E2EF;" parent="1" vertex="1">
+          <mxGeometry x="48" y="200" width="688" height="336" as="geometry" />
+        </mxCell>
+        <mxCell id="hypothesis-heading" value="Гипотеза и варианты" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="220" width="640" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="name-label" value="Название эксперимента" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="260" width="312" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="name" value="Порядок полей адреса" style="rounded=1;arcSize=16;html=1;align=left;spacingLeft=10;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="284" width="312" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="key-label" value="Ключ эксперимента" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="400" y="260" width="312" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="key" value="address_fields_order" style="rounded=1;arcSize=16;html=1;align=left;spacingLeft=10;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="400" y="284" width="312" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="hypothesis-label" value="Гипотеза" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="336" width="640" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="hypothesis" value="Если перенести поле «Индекс» перед полем «Улица», конверсия в заказ вырастет с 10% как минимум до 12,84%." style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="360" width="640" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="variant-a-label" value="Вариант A · контроль" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="428" width="312" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="variant-a" value="Текущая форма: индекс после улицы." style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=left;spacingLeft=10;spacingRight=10;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="452" width="312" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="variant-b-label" value="Вариант B · тест" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="400" y="428" width="312" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="variant-b" value="Новая форма: индекс перед улицей." style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=left;spacingLeft=10;spacingRight=10;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="400" y="452" width="312" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="params-panel" style="rounded=1;arcSize=4;fillColor=#FFFFFF;strokeColor=#D9E2EF;" parent="1" vertex="1">
+          <mxGeometry x="48" y="552" width="688" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="params-heading" value="Параметры эксперимента" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="572" width="640" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="window-label" value="Срок на покупку" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="616" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="window" value="24 ч" style="rounded=1;arcSize=16;html=1;align=left;spacingLeft=10;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="640" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="share-b-label" value="Доля B · задаётся" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="292" y="616" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="share-b" value="20%" style="rounded=1;arcSize=16;html=1;align=left;spacingLeft=10;fillColor=#FFFFFF;strokeColor=#254DB1;strokeWidth=2;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="292" y="640" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="share-a-label" value="Доля A · автоматически" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="512" y="616" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="share-a" value="80%" style="rounded=1;arcSize=16;html=1;align=left;spacingLeft=10;fillColor=#EDF1F7;strokeColor=#D9E2EF;fontFamily=Arial;fontSize=15;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="512" y="640" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="window-hint" value="Срок одинаков для A и B и отсчитывается от первого назначения участника." style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="72" y="690" width="640" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="share-hint" value="Доля B должна быть больше 0% и меньше 100%. Доля A = 100% − доля B." style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="72" y="714" width="640" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="baseline-label" value="Базовая конверсия" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="752" width="148" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="baseline" value="10%" style="rounded=1;arcSize=16;html=1;align=left;spacingLeft=10;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="72" y="776" width="148" height="40" as="geometry" />
+        </mxCell>
+        <object label="Прирост (MDE)" tooltip="Минимально интересующий прирост конверсии в процентных пунктах." id="mde-label">
+          <mxCell style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+            <mxGeometry x="236" y="752" width="148" height="20" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="mde" value="+2,84 п.п." style="rounded=1;arcSize=16;html=1;align=left;spacingLeft=10;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="236" y="776" width="148" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="alpha-label" value="Значимость (α)" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="400" y="752" width="148" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="alpha" value="5%" style="rounded=1;arcSize=16;html=1;align=left;spacingLeft=10;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="400" y="776" width="148" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="power-label" value="Мощность" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="564" y="752" width="148" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="power" value="80%" style="rounded=1;arcSize=16;html=1;align=left;spacingLeft=10;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="564" y="776" width="148" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="mde-hint" value="MDE — минимально интересующий прирост в процентных пунктах." style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="72" y="832" width="640" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="calculator-panel" style="rounded=1;arcSize=4;fillColor=#FFFFFF;strokeColor=#D9E2EF;" parent="1" vertex="1">
+          <mxGeometry x="760" y="200" width="392" height="336" as="geometry" />
+        </mxCell>
+        <mxCell id="calculator-title" value="Калькулятор выборки" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="784" y="220" width="344" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="metric" value="Метрика: конверсия в заказ" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="784" y="256" width="344" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="sample-a-block" style="rounded=1;arcSize=10;fillColor=#EEF3FF;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="784" y="296" width="344" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="sample-a-label" value="A · контроль, 80%" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="800" y="310" width="176" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sample-a" value="4 800" style="text;html=1;align=right;spacing=0;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="992" y="306" width="120" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="sample-b-block" style="rounded=1;arcSize=10;fillColor=#EEF3FF;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry x="784" y="352" width="344" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="sample-b-label" value="B · тест, 20%" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="800" y="366" width="176" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sample-b" value="1 200" style="text;html=1;align=right;spacing=0;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="992" y="362" width="120" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="sample-total-label" value="Всего участников" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="784" y="420" width="192" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sample-total" value="6 000" style="text;html=1;align=right;spacing=0;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="992" y="416" width="120" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="recalc-hint" value="Выборка пересчитывается при изменении параметров." style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="784" y="464" width="344" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="sample-note" value="Числа в макете округлены вверх до сотен." style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="784" y="488" width="344" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="return-panel" style="rounded=1;arcSize=8;fillColor=#FFF4D9;strokeColor=#DBC07F;" parent="1" vertex="1">
+          <mxGeometry x="760" y="552" width="392" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="return-heading" value="План возвращён на доработку" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#764C0A;" parent="1" vertex="1">
+          <mxGeometry x="784" y="572" width="344" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="return-comment" value="Комментарий аналитика: «Уменьшите долю B до 20%, чтобы ограничить трафик на новый вариант»." style="text;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#764C0A;" parent="1" vertex="1">
+          <mxGeometry x="784" y="601" width="344" height="60" as="geometry" />
+        </mxCell>
+        <object label="Сохранить черновик" tooltip="Сохраняет изменения в статусе DRAFT без отправки аналитику." id="save">
+          <mxCell style="rounded=1;arcSize=16;html=1;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+            <mxGeometry x="704" y="904" width="200" height="44" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="Отправить на согласование" tooltip="Переводит план из DRAFT в IN_REVIEW и отправляет аналитику. Эксперимент ещё не запущен." id="submit">
+          <mxCell style="rounded=1;arcSize=16;html=1;fillColor=#254DB1;strokeColor=none;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#FFFFFF;" parent="1" vertex="1">
+            <mxGeometry x="920" y="904" width="232" height="44" as="geometry" />
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

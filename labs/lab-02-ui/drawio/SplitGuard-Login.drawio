@@ -1,0 +1,75 @@
+<mxfile host="drawio-plugin" modified="2026-11-24T11:48:19.542Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="22.1.22" etag="GrcqHA1U0ar7NlKiIGQ3" type="embed" pages="2">
+  <diagram id="login-default" name="Вход — обычное состояние">
+    <mxGraphModel dx="926" dy="331" grid="1" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="960" pageHeight="640" background="#F3F6FB" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="panel" value="" style="rounded=1;arcSize=5;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D9E2EF;" parent="1" vertex="1">
+          <mxGeometry x="256" y="112" width="448" height="416" as="geometry" />
+        </mxCell>
+        <mxCell id="brand" value="SplitGuard" style="text;html=1;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="296" y="148" width="368" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="Вход" style="text;html=1;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=32;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="296" y="188" width="368" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="description" value="Войдите в рабочую учётную запись." style="text;html=1;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="296" y="232" width="368" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="login-label" value="Логин" style="text;html=1;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="296" y="276" width="368" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="login-field" value="Введите логин" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;align=left;spacingLeft=12;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#52617A;" parent="1" vertex="1">
+          <mxGeometry x="296" y="304" width="368" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="password-label" value="Пароль" style="text;html=1;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="296" y="364" width="368" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="password-field" value="Введите пароль" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;align=left;spacingLeft=12;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#52617A;" parent="1" vertex="1">
+          <mxGeometry x="296" y="392" width="368" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="submit" value="Войти" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#254DB1;strokeColor=none;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#FFFFFF;" parent="1" vertex="1">
+          <mxGeometry x="296" y="452" width="368" height="44" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="login-error" name="Вход — ошибка">
+    <mxGraphModel dx="926" dy="331" grid="1" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="960" pageHeight="640" background="#F3F6FB" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="panel" value="" style="rounded=1;arcSize=5;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D9E2EF;" parent="1" vertex="1">
+          <mxGeometry x="256" y="80" width="448" height="480" as="geometry" />
+        </mxCell>
+        <mxCell id="brand" value="SplitGuard" style="text;html=1;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="296" y="116" width="368" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="Вход" style="text;html=1;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=32;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="296" y="156" width="368" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="description" value="Войдите в рабочую учётную запись." style="text;html=1;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="296" y="200" width="368" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="error" value="Неверный логин или пароль" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;align=left;spacingLeft=12;fillColor=#FEF2F2;strokeColor=#D96E6E;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#991B1B;" parent="1" vertex="1">
+          <mxGeometry x="296" y="244" width="368" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="login-label" value="Логин" style="text;html=1;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="296" y="308" width="368" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="login-field" value="demo.user" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;align=left;spacingLeft=12;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="296" y="336" width="368" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="password-label" value="Пароль" style="text;html=1;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="296" y="396" width="368" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="password-field" value="Введите пароль" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;align=left;spacingLeft=12;fillColor=#FFFFFF;strokeColor=#8797AF;fontFamily=Arial;fontSize=15;fontColor=#52617A;" parent="1" vertex="1">
+          <mxGeometry x="296" y="424" width="368" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="submit" value="Войти" style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#254DB1;strokeColor=none;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#FFFFFF;" parent="1" vertex="1">
+          <mxGeometry x="296" y="484" width="368" height="44" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

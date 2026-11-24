@@ -1,0 +1,328 @@
+<mxfile host="drawio-plugin" modified="2026-11-24T10:48:08.131Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="22.1.22" etag="r2vMlSy4-jQ8HEj2uUbY" type="embed" pages="2">
+  <diagram id="registry-pm" name="Реестр — PM">
+    <mxGraphModel dx="926" dy="559" grid="1" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="720" background="#F3F6FB" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry width="1200" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="brand" value="SplitGuard" style="text;html=1;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="48" y="24" width="240" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="role" value="PM · Менеджер продукта" style="rounded=1;arcSize=35;html=1;fillColor=#EEF3FF;strokeColor=none;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="928" y="20" width="224" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="Реестр экспериментов" style="text;html=1;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=32;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="48" y="112" width="760" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="description" value="Планирование, набор участников и итоги A/B-экспериментов" style="text;html=1;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="48" y="160" width="760" height="24" as="geometry" />
+        </mxCell>
+        <object label="+ Новый эксперимент" tooltip="Открывает форму создания эксперимента. Доступно только менеджеру продукта." id="new-experiment">
+          <mxCell style="rounded=1;arcSize=16;whiteSpace=wrap;html=1;fillColor=#254DB1;strokeColor=none;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#FFFFFF;" parent="1" vertex="1">
+            <mxGeometry x="928" y="120" width="224" height="44" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="table" style="rounded=1;arcSize=3;fillColor=#FFFFFF;strokeColor=#D9E2EF;" parent="1" vertex="1">
+          <mxGeometry x="48" y="208" width="1104" height="388" as="geometry" />
+        </mxCell>
+        <mxCell id="col-experiment" value="Эксперимент" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="72" y="222" width="260" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="col-status" value="Статус" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="352" y="222" width="128" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="col-a" value="Набор A" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="512" y="222" width="112" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="col-b" value="Набор B" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="640" y="222" width="112" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="col-result" value="Итог" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="768" y="222" width="310" height="20" as="geometry" />
+        </mxCell>
+        <object label="" tooltip="Открыть карточку эксперимента «Порядок полей адреса»." id="row-draft">
+          <mxCell style="rounded=0;fillColor=#FFFFFF;strokeColor=#D9E2EF;" parent="1" vertex="1">
+            <mxGeometry x="48" y="256" width="1104" height="68" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="draft-name" value="Порядок полей адреса" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="72" y="269" width="260" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="draft-status" value="Черновик" style="rounded=1;arcSize=40;html=1;fillColor=#EDF1F7;strokeColor=none;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="352" y="277" width="96" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="draft-a" value="0 / 4 800" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="512" y="279" width="112" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="draft-b" value="0 / 1 200" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="640" y="279" width="112" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="draft-result" value="—" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="768" y="279" width="310" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="draft-arrow" value="›" style="text;html=1;align=center;spacing=0;fontFamily=Arial;fontSize=26;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="1104" y="274" width="24" height="32" as="geometry" />
+        </mxCell>
+        <object label="" tooltip="Открыть карточку эксперимента «Подсказка о доставке»." id="row-review">
+          <mxCell style="rounded=0;fillColor=#FFFFFF;strokeColor=#D9E2EF;" parent="1" vertex="1">
+            <mxGeometry x="48" y="324" width="1104" height="68" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="review-name" value="Подсказка о доставке" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="72" y="337" width="260" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="review-status" value="На согласовании" style="rounded=1;arcSize=40;html=1;fillColor=#FFF4D9;strokeColor=none;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#764C0A;" parent="1" vertex="1">
+          <mxGeometry x="352" y="345" width="134" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="review-a" value="0 / 3 200" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="512" y="347" width="112" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="review-b" value="0 / 3 200" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="640" y="347" width="112" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="review-result" value="—" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="768" y="347" width="310" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="review-arrow" value="›" style="text;html=1;align=center;spacing=0;fontFamily=Arial;fontSize=26;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="1104" y="342" width="24" height="32" as="geometry" />
+        </mxCell>
+        <object label="" tooltip="Открыть карточку эксперимента «Текст кнопки оплаты»." id="row-running">
+          <mxCell style="rounded=0;fillColor=#FFFFFF;strokeColor=#D9E2EF;" parent="1" vertex="1">
+            <mxGeometry x="48" y="392" width="1104" height="68" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="running-name" value="Текст кнопки оплаты" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="72" y="405" width="260" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="running-status" value="Идёт" style="rounded=1;arcSize=40;html=1;fillColor=#EEF3FF;strokeColor=none;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="352" y="413" width="68" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="running-a" value="2 480 / 4 800" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="512" y="415" width="112" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="running-b" value="620 / 1 200" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="640" y="415" width="112" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="running-result" value="—" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="768" y="415" width="310" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="running-arrow" value="›" style="text;html=1;align=center;spacing=0;fontFamily=Arial;fontSize=26;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="1104" y="410" width="24" height="32" as="geometry" />
+        </mxCell>
+        <object label="" tooltip="Открыть карточку: сохранённый результат, подтверждённое решение и комментарий аналитика." id="row-completed">
+          <mxCell style="rounded=0;fillColor=#FFFFFF;strokeColor=#D9E2EF;" parent="1" vertex="1">
+            <mxGeometry x="48" y="460" width="1104" height="68" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="completed-name" value="Форма заказа на одной странице" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="72" y="473" width="270" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="completed-status" value="Завершён" style="rounded=1;arcSize=40;html=1;fillColor=#EDF1F7;strokeColor=none;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="352" y="481" width="96" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="completed-a" value="6 700 / 6 700" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="512" y="483" width="112" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="completed-b" value="6 700 / 6 700" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="640" y="483" width="112" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="completed-result" value="Статистически значимый рост (B &gt; A)" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#156347;" parent="1" vertex="1">
+          <mxGeometry x="768" y="473" width="320" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="completed-decision" value="Решение: рекомендовать B" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="768" y="498" width="320" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="completed-arrow" value="›" style="text;html=1;align=center;spacing=0;fontFamily=Arial;fontSize=26;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="1104" y="478" width="24" height="32" as="geometry" />
+        </mxCell>
+        <object label="" tooltip="Открыть карточку: сохранённые показатели и проверка перекоса, итог закрытия без победителя и комментарий аналитика." id="row-skew">
+          <mxCell style="rounded=0;fillColor=#FFFFFF;strokeColor=#D9E2EF;" parent="1" vertex="1">
+            <mxGeometry x="48" y="528" width="1104" height="68" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="skew-name" value="Блок выбора доставки" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="72" y="541" width="260" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="skew-status" value="Завершён" style="rounded=1;arcSize=40;html=1;fillColor=#EDF1F7;strokeColor=none;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="352" y="549" width="96" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="skew-a" value="1 550 / 4 800" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="512" y="551" width="112" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="skew-b" value="1 450 / 1 200" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="640" y="551" width="112" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="skew-result" value="Результат недостоверен" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#991B1B;" parent="1" vertex="1">
+          <mxGeometry x="768" y="541" width="320" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="skew-reason" value="Обнаружен перекос групп · без победителя" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="768" y="566" width="320" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="skew-arrow" value="›" style="text;html=1;align=center;spacing=0;fontFamily=Arial;fontSize=26;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="1104" y="546" width="24" height="32" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="registry-analyst" name="Реестр — ANALYST">
+    <mxGraphModel dx="926" dy="559" grid="1" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="720" background="#F3F6FB" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;" parent="1" vertex="1">
+          <mxGeometry width="1200" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="brand" value="SplitGuard" style="text;html=1;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=18;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="48" y="24" width="240" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="role" value="ANALYST · Аналитик" style="rounded=1;arcSize=35;html=1;fillColor=#EEF3FF;strokeColor=none;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="928" y="20" width="224" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="Реестр экспериментов" style="text;html=1;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=32;fontStyle=1;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="48" y="112" width="760" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="table" style="rounded=1;arcSize=3;fillColor=#FFFFFF;strokeColor=#D9E2EF;" parent="1" vertex="1">
+          <mxGeometry x="48" y="208" width="1104" height="388" as="geometry" />
+        </mxCell>
+        <mxCell id="col-experiment" value="Эксперимент" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="72" y="222" width="260" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="col-status" value="Статус" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="352" y="222" width="128" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="col-a" value="Набор A" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="512" y="222" width="112" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="col-b" value="Набор B" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="640" y="222" width="112" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="col-result" value="Итог" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="768" y="222" width="310" height="20" as="geometry" />
+        </mxCell>
+        <object label="" tooltip="Открыть карточку эксперимента «Порядок полей адреса»." id="row-draft">
+          <mxCell style="rounded=0;fillColor=#FFFFFF;strokeColor=#D9E2EF;" parent="1" vertex="1">
+            <mxGeometry x="48" y="256" width="1104" height="68" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="draft-name" value="Порядок полей адреса" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="72" y="269" width="260" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="draft-status" value="Черновик" style="rounded=1;arcSize=40;html=1;fillColor=#EDF1F7;strokeColor=none;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="352" y="277" width="96" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="draft-a" value="0 / 4 800" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="512" y="279" width="112" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="draft-b" value="0 / 1 200" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="640" y="279" width="112" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="draft-result" value="—" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="768" y="279" width="310" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="draft-arrow" value="›" style="text;html=1;align=center;spacing=0;fontFamily=Arial;fontSize=26;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="1104" y="274" width="24" height="32" as="geometry" />
+        </mxCell>
+        <object label="" tooltip="Открыть карточку эксперимента «Подсказка о доставке»." id="row-review">
+          <mxCell style="rounded=0;fillColor=#FFFFFF;strokeColor=#D9E2EF;" parent="1" vertex="1">
+            <mxGeometry x="48" y="324" width="1104" height="68" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="review-name" value="Подсказка о доставке" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="72" y="337" width="260" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="review-status" value="На согласовании" style="rounded=1;arcSize=40;html=1;fillColor=#FFF4D9;strokeColor=none;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#764C0A;" parent="1" vertex="1">
+          <mxGeometry x="352" y="345" width="134" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="review-a" value="0 / 3 200" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="512" y="347" width="112" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="review-b" value="0 / 3 200" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="640" y="347" width="112" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="review-result" value="—" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="768" y="347" width="310" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="review-arrow" value="›" style="text;html=1;align=center;spacing=0;fontFamily=Arial;fontSize=26;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="1104" y="342" width="24" height="32" as="geometry" />
+        </mxCell>
+        <object label="" tooltip="Открыть карточку эксперимента «Текст кнопки оплаты»." id="row-running">
+          <mxCell style="rounded=0;fillColor=#FFFFFF;strokeColor=#D9E2EF;" parent="1" vertex="1">
+            <mxGeometry x="48" y="392" width="1104" height="68" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="running-name" value="Текст кнопки оплаты" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="72" y="405" width="260" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="running-status" value="Идёт" style="rounded=1;arcSize=40;html=1;fillColor=#EEF3FF;strokeColor=none;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="352" y="413" width="68" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="running-a" value="2 480 / 4 800" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="512" y="415" width="112" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="running-b" value="620 / 1 200" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="640" y="415" width="112" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="running-result" value="—" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="768" y="415" width="310" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="running-arrow" value="›" style="text;html=1;align=center;spacing=0;fontFamily=Arial;fontSize=26;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="1104" y="410" width="24" height="32" as="geometry" />
+        </mxCell>
+        <object label="" tooltip="Открыть карточку: сохранённый результат, подтверждённое решение и комментарий аналитика." id="row-completed">
+          <mxCell style="rounded=0;fillColor=#FFFFFF;strokeColor=#D9E2EF;" parent="1" vertex="1">
+            <mxGeometry x="48" y="460" width="1104" height="68" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="completed-name" value="Форма заказа на одной странице" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="72" y="473" width="270" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="completed-status" value="Завершён" style="rounded=1;arcSize=40;html=1;fillColor=#EDF1F7;strokeColor=none;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="352" y="481" width="96" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="completed-a" value="6 700 / 6 700" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="512" y="483" width="112" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="completed-b" value="6 700 / 6 700" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="640" y="483" width="112" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="completed-result" value="Статистически значимый рост (B &gt; A)" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#156347;" parent="1" vertex="1">
+          <mxGeometry x="768" y="473" width="320" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="completed-decision" value="Решение: рекомендовать B" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="768" y="498" width="320" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="completed-arrow" value="›" style="text;html=1;align=center;spacing=0;fontFamily=Arial;fontSize=26;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="1104" y="478" width="24" height="32" as="geometry" />
+        </mxCell>
+        <object label="" tooltip="Открыть карточку: сохранённые показатели и проверка перекоса, итог закрытия без победителя и комментарий аналитика." id="row-skew">
+          <mxCell style="rounded=0;fillColor=#FFFFFF;strokeColor=#D9E2EF;" parent="1" vertex="1">
+            <mxGeometry x="48" y="528" width="1104" height="68" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="skew-name" value="Блок выбора доставки" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=16;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="72" y="541" width="260" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="skew-status" value="Завершён" style="rounded=1;arcSize=40;html=1;fillColor=#EDF1F7;strokeColor=none;fontFamily=Arial;fontSize=13;fontStyle=1;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="352" y="549" width="96" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="skew-a" value="1 550 / 4 800" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="512" y="551" width="112" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="skew-b" value="1 450 / 1 200" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#14213D;" parent="1" vertex="1">
+          <mxGeometry x="640" y="551" width="112" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="skew-result" value="Результат недостоверен" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=14;fontStyle=1;fontColor=#991B1B;" parent="1" vertex="1">
+          <mxGeometry x="768" y="541" width="320" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="skew-reason" value="Обнаружен перекос групп · без победителя" style="text;html=1;align=left;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#475569;" parent="1" vertex="1">
+          <mxGeometry x="768" y="566" width="320" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="skew-arrow" value="›" style="text;html=1;align=center;spacing=0;fontFamily=Arial;fontSize=26;fontStyle=1;fontColor=#254DB1;" parent="1" vertex="1">
+          <mxGeometry x="1104" y="546" width="24" height="32" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
