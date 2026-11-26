@@ -1,0 +1,462 @@
+<mxfile host="drawio-plugin" modified="2026-11-26T10:34:47.674Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="22.1.22" etag="6uy8z8zRhZnFYnYXZfka" type="embed">
+  <diagram id="physical-model" name="Физическая модель">
+    <mxGraphModel dx="474" dy="559" grid="1" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3279" pageHeight="2160" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="users" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="32" y="32" width="640" height="432" as="geometry" />
+        </mxCell>
+        <mxCell id="users-outline" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#94A3B8;" parent="users" vertex="1" connectable="0">
+          <mxGeometry width="640" height="432" as="geometry" />
+        </mxCell>
+        <mxCell id="users-title" value="users  ·  Пользователи системы" style="rounded=0;fillColor=#254DB1;strokeColor=#254DB1;align=left;spacingLeft=14;fontColor=#FFFFFF;fontSize=17;fontStyle=1;" parent="users" vertex="1">
+          <mxGeometry width="640" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="users-columns" value="Столбцы" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="users" vertex="1" connectable="0">
+          <mxGeometry y="40" width="640" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="users-id" value="PK   id             bigint GENERATED ALWAYS AS IDENTITY" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="users" vertex="1">
+          <mxGeometry y="68" width="640" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="users-login" value="UQ   login          text NOT NULL" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="users" vertex="1">
+          <mxGeometry y="96" width="640" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="users-password-hash" value="     password_hash  text NOT NULL" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="users" vertex="1">
+          <mxGeometry y="124" width="640" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="users-role" value="     role           text NOT NULL" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="users" vertex="1">
+          <mxGeometry y="152" width="640" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="users-constraints" value="Ограничения" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="users" vertex="1" connectable="0">
+          <mxGeometry y="180" width="640" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="users-pk" value="PRIMARY KEY (id)" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="users" vertex="1">
+          <mxGeometry y="208" width="640" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="users-uq-login" value="UNIQUE (login)" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="users" vertex="1">
+          <mxGeometry y="236" width="640" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="users-ck-login" value="CHECK (login ~ &#39;^[a-z0-9._-]+$&#39;)" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="users" vertex="1">
+          <mxGeometry y="264" width="640" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="users-ck-password-hash" value="CHECK (password_hash &lt;&gt; &#39;&#39;)" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="users" vertex="1">
+          <mxGeometry y="292" width="640" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="users-ck-role" value="CHECK (role IN (&#39;PM&#39;, &#39;ANALYST&#39;))" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="users" vertex="1">
+          <mxGeometry y="320" width="640" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="users-indexes" value="Индексы PostgreSQL  ·  создаются ограничениями PK и UQ" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="users" vertex="1" connectable="0">
+          <mxGeometry y="348" width="640" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="users-index-pk" value="users_pkey       UNIQUE BTREE (id)" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="users" vertex="1">
+          <mxGeometry y="376" width="640" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="users-index-login" value="users_login_key  UNIQUE BTREE (login)" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="users" vertex="1">
+          <mxGeometry y="404" width="640" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="816" y="32" width="736" height="1024" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-outline" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#94A3B8;" parent="experiment" vertex="1" connectable="0">
+          <mxGeometry width="736" height="1024" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-title" value="experiment  ·  План A/B-эксперимента" style="rounded=0;fillColor=#254DB1;strokeColor=#254DB1;align=left;spacingLeft=14;fontColor=#FFFFFF;fontSize=17;fontStyle=1;" parent="experiment" vertex="1">
+          <mxGeometry width="736" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-passport" value="Паспорт эксперимента" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="experiment" vertex="1" connectable="0">
+          <mxGeometry y="40" width="736" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-id" value="PK   id              bigint GENERATED ALWAYS AS IDENTITY" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="experiment" vertex="1">
+          <mxGeometry y="68" width="736" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-key" value="UQ   experiment_key  text NOT NULL" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="experiment" vertex="1">
+          <mxGeometry y="96" width="736" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-author" value="FK   author_id       bigint NOT NULL" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="experiment" vertex="1">
+          <mxGeometry y="124" width="736" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-name" value="     title           text NOT NULL" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="experiment" vertex="1">
+          <mxGeometry y="152" width="736" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-status" value="     status          text NOT NULL DEFAULT &#39;DRAFT&#39;" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="experiment" vertex="1">
+          <mxGeometry y="180" width="736" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-design" value="Что проверяем" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="experiment" vertex="1" connectable="0">
+          <mxGeometry y="208" width="736" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-design-fields" value="     hypothesis      text      — гипотеза&#xa;     variant_a       text      — описание контроля&#xa;     variant_b       text      — описание тестового варианта" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="experiment" vertex="1">
+          <mxGeometry y="236" width="736" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-plan" value="План сбора  ·  параметры и расчётные цели" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="experiment" vertex="1" connectable="0">
+          <mxGeometry y="308" width="736" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-plan-fields" value="     traffic_b_pct   numeric NOT NULL DEFAULT 50   — доля B, %&#xa;     purchase_window interval  — срок на покупку от первого назначения&#xa;     baseline_pct    numeric   — базовая конверсия, %&#xa;     mde_pp          numeric   — минимальный прирост, п.п.&#xa;     alpha           numeric   — уровень значимости, доля единицы&#xa;     power           numeric   — мощность, доля единицы&#xa;     target_n_a      integer   — план участников A&#xa;     target_n_b      integer   — план участников B" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="experiment" vertex="1">
+          <mxGeometry y="336" width="736" height="168" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-constraints" value="Ограничения PostgreSQL" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="experiment" vertex="1" connectable="0">
+          <mxGeometry y="504" width="736" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-keys" value="PRIMARY KEY (id)&#xa;UNIQUE (experiment_key)&#xa;FOREIGN KEY (author_id) REFERENCES users(id) ON DELETE RESTRICT" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="experiment" vertex="1">
+          <mxGeometry y="532" width="736" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-checks" value="CHECK (experiment_key ~ &#39;[^[:space:]]&#39; AND title ~ &#39;[^[:space:]]&#39;)&#xa;CHECK (status IN (&#39;DRAFT&#39;, &#39;IN_REVIEW&#39;, &#39;RUNNING&#39;, &#39;COMPLETED&#39;))&#xa;CHECK (traffic_b_pct &gt; 0 AND traffic_b_pct &lt; 100)&#xa;CHECK (purchase_window &gt; interval &#39;0&#39;)&#xa;CHECK (baseline_pct &gt; 0 AND baseline_pct &lt; 100)&#xa;CHECK (mde_pp &gt; 0 AND baseline_pct + mde_pp &lt;= 100)&#xa;CHECK (alpha &gt; 0 AND alpha &lt; 1 AND power &gt; 0 AND power &lt; 1)&#xa;CHECK (target_n_a &gt; 0 AND target_n_b &gt; 0)" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="experiment" vertex="1">
+          <mxGeometry y="596" width="736" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-ready-check" value="CHECK (status = &#39;DRAFT&#39; OR (&#xa;  ROW(hypothesis, variant_a, variant_b, purchase_window, baseline_pct,&#xa;      mde_pp, alpha, power, target_n_a, target_n_b) IS NOT NULL&#xa;  AND hypothesis ~ &#39;[^[:space:]]&#39; AND variant_a ~ &#39;[^[:space:]]&#39;&#xa;  AND variant_b ~ &#39;[^[:space:]]&#39;))" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="experiment" vertex="1">
+          <mxGeometry y="756" width="736" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-indexes" value="Индексы PostgreSQL  ·  создаются ограничениями PK и UQ" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="experiment" vertex="1" connectable="0">
+          <mxGeometry y="864" width="736" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-index-list" value="experiment_pkey                UNIQUE BTREE (id)&#xa;experiment_experiment_key_key  UNIQUE BTREE (experiment_key)" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="experiment" vertex="1">
+          <mxGeometry y="892" width="736" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-service-rules" value="Правила приложения" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="experiment" vertex="1" connectable="0">
+          <mxGeometry y="944" width="736" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-freeze" value="Эксперимент создаёт PM. С момента запуска план и цели A/B зафиксированы.&#xa;Завершение меняет статус RUNNING → COMPLETED." style="text;align=left;verticalAlign=middle;spacingLeft=14;fontSize=15;fontColor=#233755;" parent="experiment" vertex="1">
+          <mxGeometry y="972" width="736" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="plan-review" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="32" y="484" width="640" height="616" as="geometry" />
+        </mxCell>
+        <mxCell id="plan-review-outline" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#94A3B8;" parent="plan-review" vertex="1" connectable="0">
+          <mxGeometry width="640" height="616" as="geometry" />
+        </mxCell>
+        <mxCell id="plan-review-title" value="plan_review  ·  История согласования плана" style="rounded=0;fillColor=#254DB1;strokeColor=#254DB1;align=left;spacingLeft=14;fontColor=#FFFFFF;fontSize=17;fontStyle=1;" parent="plan-review" vertex="1">
+          <mxGeometry width="640" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="plan-review-columns" value="Столбцы  ·  одна запись на действие" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="plan-review" vertex="1" connectable="0">
+          <mxGeometry y="40" width="640" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="plan-review-id" value="PK   id             bigint GENERATED ALWAYS AS IDENTITY" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="plan-review" vertex="1">
+          <mxGeometry y="68" width="640" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="plan-review-experiment-id" value="FK   experiment_id  bigint NOT NULL" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="plan-review" vertex="1">
+          <mxGeometry y="94" width="640" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="plan-review-actor-id" value="FK   actor_id       bigint NOT NULL" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="plan-review" vertex="1">
+          <mxGeometry y="120" width="640" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="plan-review-action" value="     action         text NOT NULL" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="plan-review" vertex="1">
+          <mxGeometry y="146" width="640" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="plan-review-comment" value="     comment        text" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="plan-review" vertex="1">
+          <mxGeometry y="172" width="640" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="plan-review-acted-at" value="     acted_at       timestamptz NOT NULL DEFAULT CURRENT_TIMESTAMP" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="plan-review" vertex="1">
+          <mxGeometry y="198" width="640" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="plan-review-constraints" value="Ограничения PostgreSQL" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="plan-review" vertex="1" connectable="0">
+          <mxGeometry y="224" width="640" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="plan-review-keys" value="PRIMARY KEY (id)&#xa;FOREIGN KEY (experiment_id) REFERENCES experiment(id) ON DELETE RESTRICT&#xa;FOREIGN KEY (actor_id) REFERENCES users(id) ON DELETE RESTRICT" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="plan-review" vertex="1">
+          <mxGeometry y="252" width="640" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="plan-review-checks" value="CHECK (action IN (&#39;SUBMITTED&#39;, &#39;RETURNED&#39;, &#39;APPROVED&#39;))&#xa;CHECK (action &lt;&gt; &#39;RETURNED&#39; OR comment IS NOT NULL)&#xa;CHECK (comment IS NULL OR comment ~ &#39;[^[:space:]]&#39;)" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="plan-review" vertex="1">
+          <mxGeometry y="312" width="640" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="plan-review-indexes" value="Индексы PostgreSQL" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="plan-review" vertex="1" connectable="0">
+          <mxGeometry y="376" width="640" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="plan-review-index-list" value="plan_review_pkey      UNIQUE BTREE (id)&#xa;ix_plan_review_history&#xa;    BTREE (experiment_id, acted_at DESC, id DESC)&#xa;uq_plan_review_approved&#xa;    UNIQUE BTREE (experiment_id) WHERE action = &#39;APPROVED&#39;" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="plan-review" vertex="1">
+          <mxGeometry y="404" width="640" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="plan-review-service-rules" value="Правила приложения  ·  запись действия и смена статуса в одной транзакции" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="plan-review" vertex="1" connectable="0">
+          <mxGeometry y="504" width="640" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="plan-review-transitions" value="SUBMITTED  ·  PM       ·  DRAFT → IN_REVIEW&#xa;RETURNED   ·  ANALYST  ·  IN_REVIEW → DRAFT (с комментарием)&#xa;APPROVED   ·  ANALYST  ·  IN_REVIEW → RUNNING" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#233755;" parent="plan-review" vertex="1">
+          <mxGeometry y="532" width="640" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="assignment" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="1696" y="32" width="704" height="628" as="geometry" />
+        </mxCell>
+        <mxCell id="assignment-outline" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#94A3B8;" parent="assignment" vertex="1" connectable="0">
+          <mxGeometry width="704" height="628" as="geometry" />
+        </mxCell>
+        <mxCell id="assignment-title" value="assignment  ·  Назначения участников" style="rounded=0;fillColor=#254DB1;strokeColor=#254DB1;align=left;spacingLeft=14;fontColor=#FFFFFF;fontSize=17;fontStyle=1;" parent="assignment" vertex="1">
+          <mxGeometry width="704" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="assignment-columns" value="Столбцы  ·  одна запись на участника в эксперименте" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="assignment" vertex="1" connectable="0">
+          <mxGeometry y="40" width="704" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="assignment-id" value="PK   id             bigint GENERATED ALWAYS AS IDENTITY" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="assignment" vertex="1">
+          <mxGeometry y="68" width="704" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="assignment-experiment-id" value="FK   experiment_id  bigint NOT NULL" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="assignment" vertex="1">
+          <mxGeometry y="96" width="704" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="assignment-subject-key" value="     subject_key    text NOT NULL         — ключ посетителя магазина" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="assignment" vertex="1">
+          <mxGeometry y="124" width="704" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="assignment-variant" value="     variant        text NOT NULL         — выданный вариант" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="assignment" vertex="1">
+          <mxGeometry y="152" width="704" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="assignment-assigned-at" value="     assigned_at    timestamptz NOT NULL  — время первого назначения" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="assignment" vertex="1">
+          <mxGeometry y="180" width="704" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="assignment-constraints" value="Ограничения PostgreSQL" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="assignment" vertex="1" connectable="0">
+          <mxGeometry y="208" width="704" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="assignment-keys" value="PRIMARY KEY (id)&#xa;FOREIGN KEY (experiment_id) REFERENCES experiment(id) ON DELETE RESTRICT&#xa;CONSTRAINT uq_assignment_subject UNIQUE (experiment_id, subject_key)" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="assignment" vertex="1">
+          <mxGeometry y="236" width="704" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="assignment-checks" value="CHECK (variant IN (&#39;A&#39;, &#39;B&#39;))&#xa;CHECK (subject_key ~ &#39;[^[:space:]]&#39;)" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="assignment" vertex="1">
+          <mxGeometry y="300" width="704" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="assignment-indexes" value="Индексы PostgreSQL" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="assignment" vertex="1" connectable="0">
+          <mxGeometry y="352" width="704" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="assignment-index-list" value="assignment_pkey          UNIQUE BTREE (id)&#xa;uq_assignment_subject    UNIQUE BTREE (experiment_id, subject_key)&#xa;ix_assignment_group_time&#xa;    BTREE (experiment_id, variant, assigned_at DESC)" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="assignment" vertex="1">
+          <mxGeometry y="380" width="704" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="assignment-service-rules" value="Правила приложения" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="assignment" vertex="1" connectable="0">
+          <mxGeometry y="468" width="704" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="assignment-repeat" value="Сначала сервис ищет участника по (experiment_id, subject_key).&#xa;При повторном или одновременном запросе возвращает сохранённый вариант.&#xa;Время первого назначения и срок на покупку не меняются.&#xa;Если участник новый, запись создаётся только при открытом наборе.&#xa;После остановки набора новый посетитель получает A без записи в assignment." style="text;align=left;verticalAlign=middle;spacingLeft=14;fontSize=15;fontColor=#233755;" parent="assignment" vertex="1">
+          <mxGeometry y="496" width="704" height="132" as="geometry" />
+        </mxCell>
+        <mxCell id="purchase-event" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="2544" y="32" width="704" height="540" as="geometry" />
+        </mxCell>
+        <mxCell id="purchase-event-outline" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#94A3B8;" parent="purchase-event" vertex="1" connectable="0">
+          <mxGeometry width="704" height="540" as="geometry" />
+        </mxCell>
+        <mxCell id="purchase-event-title" value="purchase_event  ·  Покупки участников" style="rounded=0;fillColor=#254DB1;strokeColor=#254DB1;align=left;spacingLeft=14;fontColor=#FFFFFF;fontSize=17;fontStyle=1;" parent="purchase-event" vertex="1">
+          <mxGeometry width="704" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="purchase-event-columns" value="Столбцы  ·  одна запись на принятое сообщение о покупке" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="purchase-event" vertex="1" connectable="0">
+          <mxGeometry y="40" width="704" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="purchase-event-id" value="PK   id             bigint GENERATED ALWAYS AS IDENTITY" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="purchase-event" vertex="1">
+          <mxGeometry y="68" width="704" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="purchase-event-assignment-id" value="FK   assignment_id  bigint NOT NULL" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="purchase-event" vertex="1">
+          <mxGeometry y="96" width="704" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="purchase-event-purchased-at" value="     purchased_at   timestamptz NOT NULL  — время покупки по данным магазина" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="purchase-event" vertex="1">
+          <mxGeometry y="124" width="704" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="purchase-event-received-at" value="     received_at    timestamptz NOT NULL  — время получения сообщения сервисом" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="purchase-event" vertex="1">
+          <mxGeometry y="152" width="704" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="purchase-event-constraints" value="Ограничения PostgreSQL" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="purchase-event" vertex="1" connectable="0">
+          <mxGeometry y="180" width="704" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="purchase-event-keys" value="PRIMARY KEY (id)&#xa;FOREIGN KEY (assignment_id) REFERENCES assignment(id) ON DELETE RESTRICT" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="purchase-event" vertex="1">
+          <mxGeometry y="208" width="704" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="purchase-event-indexes" value="Индексы PostgreSQL" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="purchase-event" vertex="1" connectable="0">
+          <mxGeometry y="260" width="704" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="purchase-event-index-list" value="purchase_event_pkey           UNIQUE BTREE (id)&#xa;ix_purchase_event_assignment  BTREE (assignment_id)" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="purchase-event" vertex="1">
+          <mxGeometry y="288" width="704" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="purchase-event-service-rules" value="Правила приложения  ·  проверка перед записью" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="purchase-event" vertex="1" connectable="0">
+          <mxGeometry y="340" width="704" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="purchase-event-window" value="конец окна = assignment.assigned_at + experiment.purchase_window&#xa;assignment.assigned_at ≤ purchased_at &lt; конец окна&#xa;received_at ≤ конец окна + 1 час" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#233755;" parent="purchase-event" vertex="1">
+          <mxGeometry y="368" width="704" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="purchase-event-counting" value="После остановки набора сервис ещё принимает покупки назначенных участников&#xa;в пределах указанных сроков. В статусе COMPLETED записи не создаются.&#xa;Для конверсии участника достаточно одной принятой покупки; вторая покупка&#xa;добавляет строку, но не увеличивает число купивших." style="text;align=left;verticalAlign=middle;spacingLeft=14;fontSize=15;fontColor=#233755;" parent="purchase-event" vertex="1">
+          <mxGeometry y="436" width="704" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="assignment-purchases" value="1 : 0..N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#254DB1;fontColor=#233755;labelBackgroundColor=#FFFFFF;fontSize=13;" parent="1" source="assignment-id" target="purchase-event-assignment-id" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-assignments" value="1 : 0..N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#254DB1;fontColor=#233755;labelBackgroundColor=#FFFFFF;fontSize=13;" parent="1" source="experiment-id" target="assignment-experiment-id" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-authorship" value="1 : 0..N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#254DB1;fontColor=#233755;labelBackgroundColor=#FFFFFF;fontSize=13;" parent="1" source="users-id" target="experiment-author" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="review-by-actor" style="edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;exitX=0;exitY=0.5;entryX=0;entryY=0.5;strokeColor=#254DB1;" parent="1" source="users-id" target="plan-review-actor-id" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="8" y="114" />
+              <mxPoint x="8" y="617" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="review-of-experiment" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;strokeColor=#254DB1;" parent="1" source="experiment-id" target="plan-review-experiment-id" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="784" y="114" />
+              <mxPoint x="784" y="591" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="result-snapshot" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="816" y="1120" width="736" height="1008" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshot-outline" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#94A3B8;" parent="result-snapshot" vertex="1" connectable="0">
+          <mxGeometry width="736" height="1008" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshot-title" value="result_snapshot  ·  Итоговый снимок эксперимента" style="rounded=0;fillColor=#254DB1;strokeColor=#254DB1;align=left;spacingLeft=14;fontColor=#FFFFFF;fontSize=17;fontStyle=1;" parent="result-snapshot" vertex="1">
+          <mxGeometry width="736" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshot-identity" value="Снимок  ·  не более одного на эксперимент" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="result-snapshot" vertex="1" connectable="0">
+          <mxGeometry y="40" width="736" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshot-experiment-id" value="PK/FK  experiment_id   bigint NOT NULL" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="result-snapshot" vertex="1">
+          <mxGeometry y="68" width="736" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshot-calculated-at" value="       calculated_at   timestamptz NOT NULL" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="result-snapshot" vertex="1">
+          <mxGeometry y="96" width="736" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshot-counts" value="Участники на момент снимка  ·  две покупки одного участника дают одного купившего" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="result-snapshot" vertex="1" connectable="0">
+          <mxGeometry y="124" width="736" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshot-count-fields" value="       assigned_a      bigint NOT NULL  — участники A&#xa;       assigned_b      bigint NOT NULL  — участники B&#xa;       buyers_a        bigint NOT NULL  — купившие в A&#xa;       buyers_b        bigint NOT NULL  — купившие в B" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="result-snapshot" vertex="1">
+          <mxGeometry y="152" width="736" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshot-srm" value="Перекос распределения (SRM)  ·  по уникальным назначениям" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="result-snapshot" vertex="1" connectable="0">
+          <mxGeometry y="232" width="736" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshot-srm-fields" value="       srm_chi2        double precision NOT NULL  — χ² Пирсона&#xa;       srm_p_value     double precision NOT NULL  — p-value проверки SRM" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="result-snapshot" vertex="1">
+          <mxGeometry y="260" width="736" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshot-effect" value="Эффект B − A и вывод расчёта" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="result-snapshot" vertex="1" connectable="0">
+          <mxGeometry y="308" width="736" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshot-effect-fields" value="       diff_pp         double precision  — разница конверсий, п.п.&#xa;       ci_low_pp       double precision  — нижняя граница ДИ, п.п.&#xa;       ci_high_pp      double precision  — верхняя граница ДИ, п.п.&#xa;       effect_p_value  double precision  — p-value двустороннего z-теста" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="result-snapshot" vertex="1">
+          <mxGeometry y="336" width="736" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshot-verdict" value="       verdict         text NOT NULL     — статистический вывод" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="result-snapshot" vertex="1">
+          <mxGeometry y="432" width="736" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshot-constraints" value="Ограничения PostgreSQL" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="result-snapshot" vertex="1" connectable="0">
+          <mxGeometry y="460" width="736" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshot-keys" value="PRIMARY KEY (experiment_id)&#xa;FOREIGN KEY (experiment_id) REFERENCES experiment(id) ON DELETE RESTRICT" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="result-snapshot" vertex="1">
+          <mxGeometry y="488" width="736" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshot-count-checks" value="CHECK (buyers_a BETWEEN 0 AND assigned_a)&#xa;CHECK (buyers_b BETWEEN 0 AND assigned_b)&#xa;CHECK (assigned_a &gt; 0 OR assigned_b &gt; 0)" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="result-snapshot" vertex="1">
+          <mxGeometry y="540" width="736" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshot-stat-checks" value="CHECK (srm_chi2 &gt;= 0 AND srm_chi2 &lt; 'Infinity'::float8)&#xa;CHECK (srm_p_value BETWEEN 0 AND 1 AND effect_p_value BETWEEN 0 AND 1)&#xa;CHECK (diff_pp BETWEEN -100 AND 100)&#xa;CHECK (ci_low_pp &gt; '-Infinity'::float8 AND ci_low_pp &lt;= ci_high_pp&#xa;       AND ci_high_pp &lt; 'Infinity'::float8)" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="result-snapshot" vertex="1">
+          <mxGeometry y="604" width="736" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshot-shape-check" value="CHECK ((verdict IN ('GROWTH', 'DECLINE', 'NOT_PROVEN')&#xa;        AND assigned_a &gt; 0 AND assigned_b &gt; 0&#xa;        AND ROW(diff_pp, ci_low_pp, ci_high_pp, effect_p_value) IS NOT NULL)&#xa;    OR (verdict = 'INVALID_SRM'&#xa;        AND ROW(diff_pp, ci_low_pp, ci_high_pp, effect_p_value) IS NULL))" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="result-snapshot" vertex="1">
+          <mxGeometry y="704" width="736" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshot-indexes" value="Индекс PostgreSQL  ·  создаётся первичным ключом" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="result-snapshot" vertex="1" connectable="0">
+          <mxGeometry y="812" width="736" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshot-index-pk" value="result_snapshot_pkey    UNIQUE BTREE (experiment_id)" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="result-snapshot" vertex="1">
+          <mxGeometry y="840" width="736" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshot-service-rules" value="Правила приложения  ·  снимок сохраняется один раз" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="result-snapshot" vertex="1" connectable="0">
+          <mxGeometry y="872" width="736" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshot-lifecycle" value="Штатный итог доступен, когда набраны обе группы, приём сообщений окончен&#xa;и значимого перекоса нет. До подтверждения решения эксперимент остаётся RUNNING.&#xa;При значимом SRM снимок создаётся только при закрытии аналитиком — в одной&#xa;транзакции с записью причины и переходом в COMPLETED. Выбор победителя не нужен.&#xa;Просмотр карточки и отклонение предложения PM не меняют сохранённый снимок." style="text;align=left;verticalAlign=middle;spacingLeft=14;fontSize=15;fontColor=#233755;" parent="result-snapshot" vertex="1">
+          <mxGeometry y="900" width="736" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="experiment-snapshot" value="1 : 0..1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToOne;startFill=0;endFill=0;exitX=1;exitY=0.9;entryX=1;entryY=0.5;strokeColor=#254DB1;fontColor=#233755;labelBackgroundColor=#FFFFFF;fontSize=13;" parent="1" source="experiment-id" target="snapshot-experiment-id" edge="1">
+          <mxGeometry x="0.8" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1592" y="125" />
+              <mxPoint x="1592" y="1202" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="decision" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="1696" y="1120" width="784" height="1008" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-outline" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#94A3B8;" parent="decision" vertex="1" connectable="0">
+          <mxGeometry width="784" height="1008" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-title" value="decision  ·  Согласование решения" style="rounded=0;fillColor=#254DB1;strokeColor=#254DB1;align=left;spacingLeft=14;fontColor=#FFFFFF;fontSize=17;fontStyle=1;" parent="decision" vertex="1">
+          <mxGeometry width="784" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-columns" value="Попытка согласования или закрытие без победителя" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="decision" vertex="1" connectable="0">
+          <mxGeometry y="40" width="784" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-id" value="PK   id              bigint GENERATED ALWAYS AS IDENTITY" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="decision" vertex="1">
+          <mxGeometry y="68" width="784" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-experiment-id" value="FK   experiment_id   bigint NOT NULL  — ключ сохранённого снимка" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="decision" vertex="1">
+          <mxGeometry y="96" width="784" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-state" value="     state           text NOT NULL" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="decision" vertex="1">
+          <mxGeometry y="124" width="784" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-proposal" value="Предложение менеджера" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="decision" vertex="1" connectable="0">
+          <mxGeometry y="152" width="784" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-choice" value="     choice          text         — оставить A или рекомендовать B" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="decision" vertex="1">
+          <mxGeometry y="180" width="784" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-proposed-by" value="FK   proposed_by     bigint       — сотрудник с ролью PM" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="decision" vertex="1">
+          <mxGeometry y="208" width="784" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-proposed-at" value="     proposed_at     timestamptz" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="decision" vertex="1">
+          <mxGeometry y="236" width="784" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-review" value="Ответ аналитика" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="decision" vertex="1" connectable="0">
+          <mxGeometry y="264" width="784" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-reviewed-by" value="FK   reviewed_by     bigint       — сотрудник с ролью ANALYST" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="decision" vertex="1">
+          <mxGeometry y="292" width="784" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-response-fields" value="     reviewed_at     timestamptz&#xa;     review_comment  text         — комментарий или причина закрытия по SRM" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="decision" vertex="1">
+          <mxGeometry y="320" width="784" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-constraints" value="Ограничения PostgreSQL" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="decision" vertex="1" connectable="0">
+          <mxGeometry y="368" width="784" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-keys" value="PRIMARY KEY (id)&#xa;FOREIGN KEY (experiment_id) REFERENCES result_snapshot(experiment_id) ON DELETE RESTRICT&#xa;FOREIGN KEY (proposed_by) REFERENCES users(id) ON DELETE RESTRICT&#xa;FOREIGN KEY (reviewed_by) REFERENCES users(id) ON DELETE RESTRICT" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="decision" vertex="1">
+          <mxGeometry y="396" width="784" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-value-checks" value="CHECK (state IN ('PENDING', 'REJECTED', 'CONFIRMED', 'CLOSED_SRM'))&#xa;CHECK (choice IN ('KEEP_A', 'RECOMMEND_B'))&#xa;CHECK (review_comment IS NULL OR review_comment ~ '[^[:space:]]')&#xa;CHECK (reviewed_at &gt;= proposed_at)" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="decision" vertex="1">
+          <mxGeometry y="480" width="784" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-shape-checks" value="CHECK (num_nonnulls(choice, proposed_by, proposed_at) =&#xa;       CASE WHEN state = 'CLOSED_SRM' THEN 0 ELSE 3 END)&#xa;CHECK (num_nonnulls(reviewed_by, reviewed_at, review_comment) =&#xa;       CASE WHEN state = 'PENDING' THEN 0 ELSE 3 END)" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="decision" vertex="1">
+          <mxGeometry y="564" width="784" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-indexes" value="Индексы PostgreSQL" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="decision" vertex="1" connectable="0">
+          <mxGeometry y="648" width="784" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-index-list" value="decision_pkey                UNIQUE BTREE (id)&#xa;ix_decision_history          BTREE (experiment_id, id DESC)&#xa;uq_decision_active_or_final  UNIQUE BTREE (experiment_id)&#xa;    WHERE state IN ('PENDING', 'CONFIRMED', 'CLOSED_SRM')" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=15;fontColor=#172B4D;" parent="decision" vertex="1">
+          <mxGeometry y="676" width="784" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-matrix" value="Состояние попытки        Предложение PM       Ответ аналитика       Статус эксперимента" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontFamily=Consolas;fontColor=#233755;fontSize=14;fontStyle=1;" parent="decision" vertex="1" connectable="0">
+          <mxGeometry y="764" width="784" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-state-rows" value="PENDING                  заполнено            пусто                 RUNNING&#xa;REJECTED                 сохраняется          заполнен              RUNNING&#xa;CONFIRMED                сохраняется          заполнен              COMPLETED&#xa;CLOSED_SRM               пусто                заполнен              COMPLETED" style="text;align=left;verticalAlign=middle;spacingLeft=14;fontFamily=Consolas;fontSize=14;fontColor=#172B4D;" parent="decision" vertex="1">
+          <mxGeometry y="792" width="784" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-service-rules" value="Правила приложения" style="rounded=0;fillColor=#EEF2FA;strokeColor=#CBD5E1;align=left;spacingLeft=14;fontColor=#233755;fontSize=13;fontStyle=1;" parent="decision" vertex="1" connectable="0">
+          <mxGeometry y="872" width="784" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="decision-lifecycle" value="PM создаёт PENDING по штатному снимку. ANALYST отвечает только на ожидающую попытку.&#xa;После отказа PM создаёт новую строку; прежняя попытка и снимок не меняются.&#xa;При подтверждении ответ и переход в COMPLETED записываются в одной транзакции.&#xa;При перекосе ANALYST в одной транзакции создаёт снимок INVALID_SRM, запись CLOSED_SRM&#xa;с причиной и закрывает эксперимент. Предложение PM и выбор A/B не требуются." style="text;align=left;verticalAlign=middle;spacingLeft=14;fontSize=15;fontColor=#233755;" parent="decision" vertex="1">
+          <mxGeometry y="900" width="784" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshot-decisions" value="1 : 0..N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;exitX=1;exitY=0.9;entryX=0;entryY=0.5;strokeColor=#254DB1;fontColor=#233755;labelBackgroundColor=#FFFFFF;fontSize=13;" parent="1" source="snapshot-experiment-id" target="decision-experiment-id" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="user-decision-proposals" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startFill=0;endFill=0;exitX=1;exitY=0.78;entryX=0;entryY=0.5;strokeColor=#52677F;" parent="1" source="users-id" target="decision-proposed-by" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="122" />
+              <mxPoint x="720" y="1072" />
+              <mxPoint x="1664" y="1072" />
+              <mxPoint x="1664" y="1342" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="user-decision-reviews" style="edgeStyle=orthogonalEdgeStyle;rounded=0;jumpStyle=arc;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startFill=0;endFill=0;exitX=1;exitY=1;entryX=0;entryY=0.5;strokeColor=#52677F;" parent="1" source="users-id" target="decision-reviewed-by" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="696" y="128" />
+              <mxPoint x="696" y="1096" />
+              <mxPoint x="1640" y="1096" />
+              <mxPoint x="1640" y="1426" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
