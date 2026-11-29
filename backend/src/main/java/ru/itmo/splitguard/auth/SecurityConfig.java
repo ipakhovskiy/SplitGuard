@@ -47,6 +47,11 @@ public class SecurityConfig {
                         .requestMatchers(HttpMethod.GET, "/api/auth/csrf").permitAll()
                         .requestMatchers(HttpMethod.GET, "/api/auth/me", "/api/experiments")
                             .hasAnyAuthority("PM", "ANALYST")
+                        .requestMatchers(HttpMethod.POST, "/api/experiments").hasAuthority("PM")
+                        .requestMatchers(HttpMethod.PATCH, "/api/experiments/{id}").hasAuthority("PM")
+                        .requestMatchers(HttpMethod.GET, "/api/experiments/{id}").hasAnyAuthority("PM", "ANALYST")
+                        .requestMatchers(org.springframework.http.HttpMethod.POST, "/api/experiments/*/submit").hasAuthority("PM")
+                        .requestMatchers(org.springframework.http.HttpMethod.POST, "/api/experiments/*/return", "/api/experiments/*/approve").hasAuthority("ANALYST")
                         .anyRequest().denyAll())
                 .exceptionHandling(errors -> errors
                         .authenticationEntryPoint(new HttpStatusEntryPoint(HttpStatus.UNAUTHORIZED)))
