@@ -1,0 +1,54 @@
+name: splitguard-jenkins
+services:
+  jenkins:
+    build:
+      context: .
+      dockerfile: controller.Dockerfile
+    ports:
+      - "127.0.0.1:8090:8080"
+    environment:
+      JAVA_OPTS: -Djenkins.install.runSetupWizard=false
+      CASC_JENKINS_CONFIG: /etc/jenkins/jenkins.yaml
+    volumes:
+      - jenkins_home:/var/jenkins_home
+      - ./jenkins.yaml:/etc/jenkins/jenkins.yaml:ro
+    secrets:
+      - admin_password
+      - git_private_key
+      - demo_env
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8080/login"]
+      start_period: 90s
+      start_interval: 3s
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  agent:
+    build:
+      context: .
+      dockerfile: agent.Dockerfile
+    depends_on:
+      jenkins:
+        condition: service_healthy
+    group_add:
+      - "${DOCKER_SOCKET_GID:-0}"
+    command: ["-url", "http://jenkins:8080/", "-webSocket", "-name", "docker-agent",
+              "-secret", "@/run/secrets/agent_secret", "-workDir", "/home/jenkins/agent"]
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    secrets:
+      - agent_secret
+
+volumes:
+  jenkins_home:
+
+secrets:
+  admin_password:
+    file: ./.local/admin_password
+  git_private_key:
+    file: ./.local/github_key
+  agent_secret:
+    file: ./.local/agent_secret
+  demo_env:
+    file: ../../.env

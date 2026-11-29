@@ -1,0 +1,61 @@
+jenkins:
+  numExecutors: 0
+  securityRealm:
+    local:
+      allowsSignup: false
+      users:
+        - id: admin
+          password: "${trim:${readFile:/run/secrets/admin_password}}"
+  authorizationStrategy:
+    loggedInUsersCanDoAnything:
+      allowAnonymousRead: false
+  nodes:
+    - permanent:
+        name: docker-agent
+        labelString: docker
+        remoteFS: /home/jenkins/agent
+        numExecutors: 1
+        launcher:
+          inbound:
+            webSocket: true
+unclassified:
+  location:
+    url: http://localhost:8090/
+security:
+  gitHostKeyVerificationConfiguration:
+    sshHostKeyVerificationStrategy:
+      manuallyProvidedKeyVerificationStrategy:
+        approvedHostKeys: "[ssh.github.com]:443 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl"
+credentials:
+  system:
+    domainCredentials:
+      - credentials:
+          - basicSSHUserPrivateKey:
+              id: splitguard-git
+              username: git
+              privateKeySource:
+                directEntry:
+                  privateKey: "${readFile:/run/secrets/git_private_key}"
+          - file:
+              id: splitguard-demo-env
+              fileName: demo.env
+              secretBytes: "${readFileBase64:/run/secrets/demo_env}"
+jobs:
+  - script: |
+      pipelineJob('SplitGuard') {
+        definition {
+          cpsScm {
+            scm {
+              git {
+                remote {
+                  url('ssh://git@ssh.github.com:443/ipakhovskiy/SplitGuard.git')
+                  credentials('splitguard-git')
+                }
+                branch('*/main')
+              }
+            }
+            scriptPath('Jenkinsfile')
+            lightweight(true)
+          }
+        }
+      }

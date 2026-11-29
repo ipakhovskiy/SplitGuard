@@ -9,3 +9,4 @@
 | 3 | Физическая модель БД  | [ЛР 3](lab-03-db/README.md)             |
 | 6 | Реализация SplitGuard | [ЛР 6](lab-06-implementation/README.md) |
 | 7 | Задачи на SQL         | [ЛР 7](lab-07-sql-tasks/README.md)      |
+| 8 | CI/CD в Jenkins       | [ЛР 8](lab-08-cicd/README.md)           |

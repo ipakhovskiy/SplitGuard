@@ -34,3 +34,36 @@ docker compose ps
    Название, ключ и статус **Черновик** должны сохраниться.
 
 Остановка с сохранением данных: `docker compose down`.
+
+## Jenkins
+
+Контроллер и сборочный агент запускаются отдельным Compose-проектом.
+Из корня репозитория в Git Bash, с тем же настроенным `.env`, выполните:
+
+```bash
+bash deploy/jenkins/start.sh
+```
+
+Откройте [Jenkins](http://localhost:8090/). Логин — `admin`, сгенерированный
+пароль находится в `deploy/jenkins/.local/admin_password`. Для нового стенда
+добавьте **публичный** ключ `deploy/jenkins/.local/github_key.pub` в GitHub →
+Settings → Deploy keys репозитория SplitGuard, без **Allow write access**.
+Повторный запуск использует прежние ключи, настройки и историю в томе `jenkins_home`.
+
+В разделе **Nodes** должен быть подключён `docker-agent` с меткой `docker`.
+Только этому агенту передан сокет Docker Desktop для управления локальным
+стендом; запускайте на нём задания из доверенной ветки. Для данного Docker
+Desktop группа сокета — `0`; на другой машине задайте `DOCKER_SOCKET_GID`,
+если группа отличается. Контроллер не выполняет сборки.
+
+Задача **SplitGuard** настроена в режиме *Pipeline script from SCM*: репозиторий
+`ipakhovskiy/SplitGuard`, ветка `*/main`, файл `Jenkinsfile` в корне, credential
+`splitguard-git` только для чтения. Первую сборку этой задачи запускают после
+добавления `Jenkinsfile`. Для развёртывания агент получает `.env` стенда через
+Jenkins Credentials (тип **Secret file**, ID `splitguard-demo-env`).
+
+Чтобы остановить только Jenkins с сохранением истории:
+
+```bash
+docker compose --env-file .env -f deploy/jenkins/compose.yml down
+```
