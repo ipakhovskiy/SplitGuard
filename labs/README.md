@@ -8,3 +8,4 @@
 | 2 | Прототип интерфейса   | [ЛР 2](lab-02-ui/README.md)             |
 | 3 | Физическая модель БД  | [ЛР 3](lab-03-db/README.md)             |
 | 6 | Реализация SplitGuard | [ЛР 6](lab-06-implementation/README.md) |
+| 7 | Задачи на SQL         | [ЛР 7](lab-07-sql-tasks/README.md)      |
