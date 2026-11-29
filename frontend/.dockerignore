@@ -1,0 +1,9 @@
+**
+!index.html
+!nginx.conf
+!package.json
+!package-lock.json
+!src/
+!src/**
+!tsconfig.json
+!vite.config.ts
