@@ -6,14 +6,49 @@ services:
       POSTGRES_USER: splitguard
       POSTGRES_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in .env}
     ports:
-      - "127.0.0.1:5432:5432"
+      - "127.0.0.1:${DB_PORT:-5432}:5432"
     volumes:
       - pg_data:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U splitguard -d splitguard"]
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "splitguard", "-d", "splitguard"]
       interval: 5s
       timeout: 3s
       retries: 10
+
+  backend:
+    build: ./backend
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      SPRING_PROFILES_ACTIVE: local
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/splitguard
+      DB_PASSWORD: ${DB_PASSWORD}
+      PM_PASSWORD:
+      ANALYST_PASSWORD:
+      STORE_API_KEY:
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/api/auth/csrf"]
+      interval: 30s
+      start_period: 60s
+      start_interval: 2s
+      timeout: 3s
+      retries: 3
+
+  frontend:
+    build: ./frontend
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${FRONTEND_PORT:-5180}:80"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/"]
+      interval: 30s
+      start_period: 10s
+      start_interval: 2s
+      timeout: 3s
+      retries: 3
 
 volumes:
   pg_data:

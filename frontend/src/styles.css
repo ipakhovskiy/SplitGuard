@@ -16,8 +16,8 @@ h1 { margin: 16px 0 4px; font-size: 32px; line-height: 1.25; }
 .login-card .subtitle { font-size: 15px; }
 .login-card form { display: grid; gap: 14px; margin-top: 20px; }
 label { display: grid; gap: 8px; font-size: 14px; font-weight: 700; }
-input, button { font: inherit; }
-input {
+input, textarea, button { font: inherit; }
+input, textarea {
   width: 100%;
   height: 44px;
   padding: 0 12px;
@@ -28,8 +28,9 @@ input {
   font-weight: 400;
 }
 input::placeholder { color: #52617a; }
+textarea { height: auto; resize: vertical; padding: 10px 12px; }
 :focus-visible { outline: 3px solid #7499f2; outline-offset: 2px; }
-button {
+button, .button-link {
   min-height: 44px;
   padding: 8px 16px;
   border: 1px solid transparent;
@@ -39,7 +40,7 @@ button {
   font-weight: 700;
   cursor: pointer;
 }
-button:hover { background: #193d97; }
+button:hover, .button-link:hover { background: #193d97; }
 button:disabled { opacity: .65; cursor: wait; }
 button.secondary { border-color: #bccae0; background: white; color: #254db1; }
 button.secondary:hover { background: #edf2ff; }
@@ -62,3 +63,20 @@ header { background: white; border-bottom: 1px solid #d9e2ef; }
 table { width: 100%; border-collapse: collapse; text-align: left; }
 th, td { padding: 12px; overflow-wrap: anywhere; border-bottom: 1px solid #d9e2ef; }
 th { color: #475569; }
+a { color: #254db1; }
+.registry-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+.button-link { display: inline-flex; align-items: center; text-decoration: none; }
+.draft-form { max-width: 800px; margin-top: 24px; padding: 24px; }
+.draft-form h2 { margin: 0 0 18px; }
+.draft-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.draft-fields .full-width { grid-column: 1 / -1; }
+.draft-fields label { margin-bottom: 8px; }
+.draft-fields :is(input, textarea):read-only { background: #f3f6fb; }
+.draft-form button { margin-top: 20px; }
+.plan-parameters h2 { margin-top: 24px; }
+.review-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.review-history { padding-left: 24px; overflow-wrap: anywhere; }
+.review-history li { margin-bottom: 8px; }
+@media (max-width: 600px) {
+  .draft-fields { grid-template-columns: 1fr; }
+}

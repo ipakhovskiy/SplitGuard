@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { connectionError, currentEmployee, type Employee } from './api'
 import { LoginForm } from './LoginForm'
-import { Registry } from './Registry'
+import { Workspace } from './Workspace'
 
 type Session = { state: 'checking' | 'offline' | 'anonymous' }
   | { state: 'authenticated'; employee: Employee }
@@ -33,7 +33,7 @@ export function App() {
 
   if (session.state === 'anonymous') return <LoginForm onLogin={checkSession} />
   if (session.state === 'authenticated') {
-    return <Registry employee={session.employee} onSignedOut={signedOut} />
+    return <Workspace employee={session.employee} onSignedOut={signedOut} />
   }
   return (
     <main className="centered">
